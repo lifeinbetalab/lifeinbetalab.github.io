@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Life in Beta</title>
+  <meta name="description" content="An ongoing experiment in thinking, building, and living. A bilingual journal and podcast by Shipei &amp; Hang.">
+  <meta name="author" content="Shipei &amp; Hang">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="mobile-menu" aria-controls="nav" aria-expanded="false">
+      <svg viewBox="0 0 22 18" width="21" height="18" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M0 5h22M0 13h22"/></svg>
+      <span>Menu</span>
+    </button>
+    <nav id="nav">
+      <a href="#home" data-copy="home">Home</a>
+      <a href="#essays" data-copy="essays">Essays</a>
+      <a href="#podcast" data-copy="podcast">Podcast</a>
+      <a href="#about" data-copy="about">About</a>
+    </nav>
+    <div class="tools">
+      <div class="language" role="group" aria-label="Language">
+        <button lang="en" data-locale="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button lang="zh-CN" data-locale="zh" aria-pressed="false">中文</button>
+      </div>
+      <a class="subscribe-link" href="#subscribe" data-copy="subscribe">Subscribe</a>
+    </div>
+  </header>
+  <main id="home">
+    <section class="cover" aria-labelledby="wordmark">
+      <div class="intro">
+        <h1 id="wordmark"><img src="./assets/life-in-beta.svg" alt="Life in Beta" width="558" height="93" fetchpriority="high"></h1>
+        <p data-copy="slogan">An ongoing experiment in thinking, building, and living.</p>
+      </div>
+      <div class="bloom"><img alt="An orange poppy dissolving into pixels." src="./assets/bloom.webp" width="1536" height="1024" fetchpriority="high"></div>
+    </section>
+    <section id="essays" class="essays section-wrap" aria-labelledby="essay-title">
+      <h2 id="essay-title" data-copy="essays">Essays</h2>
+      <div class="selection">
+        <a class="entry" href="#essay/the-last-dot">
+          <div class="essay-object" aria-hidden="true" style="background-position:left"></div>
+          <h3>The Last Dot</h3><p>Work</p>
+        </a>
+        <a class="entry" href="#essay/half-a-block">
+          <div class="essay-object" aria-hidden="true" style="background-position:center"></div>
+          <h3>Half a Block</h3><p>Relationships</p>
+        </a>
+        <a class="entry" href="#essay/the-second-crane">
+          <div class="essay-object" aria-hidden="true" style="background-position:right"></div>
+          <h3>The Second Crane</h3><p>Creativity</p>
+        </a>
+      </div>
+    </section>
+    <section id="podcast" class="podcast section-wrap" aria-labelledby="podcast-title">
+      <h2 id="podcast-title" data-copy="podcast">Podcast</h2>
+      <div class="stereo">
+        <div class="podcast-copy">
+          <h3>If intelligence becomes abundant, what will we still want to learn by hand?</h3>
+          <p data-copy="listening">A conversation between Shipei &amp; Hang.</p>
+          <div class="player">
+            <div class="player-label" data-copy="preview">Listen to the opening theme</div>
+            <audio src="./assets/theme.mp3" preload="none" controls></audio>
+            <div class="transport" hidden>
+              <button class="play-control" aria-label="Play theme">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 3.4L21 12 6 20.6z"/></svg>
+              </button>
+              <div class="wave"><input type="range" min="0" max="32" step="0.1" value="0" aria-label="Seek" aria-valuetext="0:00"></div>
+              <span class="timer">0:00 / 0:32</span>
+            </div>
+            <p role="alert" data-copy="failed" hidden>Audio unavailable. Try again.</p>
+          </div>
+        </div>
+        <img src="./assets/stereo.webp" loading="lazy" alt="" width="1122" height="1402">
+      </div>
+    </section>
+    <section id="about" class="about section-wrap" aria-labelledby="about-title">
+      <h2 id="about-title" data-copy="about">About</h2>
+      <div class="statement">
+        <p>Life in Beta is an ongoing experiment in thinking, building, and living.</p>
+        <p>As we move toward a post-AGI world, where intelligence may no longer be scarce, our understanding of work, creativity, relationships, and human purpose is being redefined.</p>
+        <p>At the intersection of technology and humanism, we explore new possibilities for individuals and civilization. Rather than seeking final answers, we embrace curiosity, independent thinking, and the art of living deliberately in an ever-changing world.</p>
+        <div class="byline"><span data-copy="creators">Created by</span>Shipei &amp; Hang</div>
+      </div>
+    </section>
+    <section id="subscribe" class="letters" aria-labelledby="letter-title">
+      <h2 id="letter-title" data-copy="letters">Letters from Life in Beta</h2>
+      <p data-copy="emails">New essays and podcast episodes, by email.</p>
+      <a class="join" data-copy="join" href="https://life-in-beta.peipeinew.chatgpt.site/#subscribe">Open subscription form</a>
+    </section>
+  </main>
+  <footer>
+    <a href="#home" class="mini-logo"><img src="./assets/life-in-beta.svg" width="558" height="93" alt="Life in Beta"></a>
+    <span>© <span id="year">2026</span> Shipei &amp; Hang</span>
+    <a href="#home" data-copy="back">Back to top</a>
+  </footer>
+  <dialog aria-labelledby="story-heading">
+    <div class="reader-header">
+      <button class="back-essays" data-close>
+        <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 4l16 16M4 20L20 4"/></svg>
+        <span data-copy="close">Close</span>
+      </button>
+      <div class="language" role="group" aria-label="Language">
+        <button lang="en" data-locale="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button lang="zh-CN" data-locale="zh" aria-pressed="false">中文</button>
+      </div>
+    </div>
+    <article>
+      <div class="essay-object" aria-hidden="true"></div>
+      <div class="category"></div>
+      <h2 id="story-heading" tabindex="-1"></h2>
+      <div class="story"></div>
+      <div class="reader-footer">
+        <button data-copy="essays" data-close>Essays</button>
+        <button class="next"></button>
+      </div>
+    </article>
+  </dialog>
+  <script src="./content.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
